@@ -1,0 +1,309 @@
+{
+  "config": {
+    "nome_societa": "ASD AtleticApp",
+    "logo_url": "",
+    "colori_sociali": [
+      "#7C3AED",
+      "#FFFFFF"
+    ]
+  },
+  "utenti": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "ruolo": "admin"
+    },
+    {
+      "id": 2,
+      "username": "coach",
+      "password": "coach123",
+      "ruolo": "coach"
+    },
+    {
+      "id": 3,
+      "username": "user",
+      "password": "user123",
+      "ruolo": "user"
+    }
+  ],
+  "squadre": [
+    {
+      "id": 1,
+      "nome": "Under 17"
+    },
+    {
+      "id": 2,
+      "nome": "Prima Squadra"
+    }
+  ],
+  "giocatori": [
+    {
+      "id": 1,
+      "nome": "Mario",
+      "cognome": "Rossi",
+      "ruolo": "Attaccante",
+      "id_squadra": 1,
+      "foto_url": "",
+      "data_scadenza_certificato": "2027-06-30",
+      "stato": "disponibile",
+      "note_mediche": "",
+      "data_rientro_prevista": "",
+      "taglia_maglia": "M",
+      "taglia_pantaloni": "M",
+      "gol_totali": 5,
+      "assist_totali": 3,
+      "presenze_totali": 12
+    },
+    {
+      "id": 2,
+      "nome": "Luca",
+      "cognome": "Bianchi",
+      "ruolo": "Centrocampista",
+      "id_squadra": 1,
+      "foto_url": "",
+      "data_scadenza_certificato": "2026-02-10",
+      "stato": "infortunato",
+      "note_mediche": "Distorsione caviglia sinistra",
+      "data_rientro_prevista": "2026-03-15",
+      "taglia_maglia": "L",
+      "taglia_pantaloni": "L",
+      "gol_totali": 2,
+      "assist_totali": 7,
+      "presenze_totali": 8
+    },
+    {
+      "id": 3,
+      "nome": "Francesco",
+      "cognome": "Neri",
+      "ruolo": "Difensore",
+      "id_squadra": 1,
+      "foto_url": "",
+      "data_scadenza_certificato": "2025-12-01",
+      "stato": "disponibile",
+      "note_mediche": "",
+      "data_rientro_prevista": "",
+      "taglia_maglia": "M",
+      "taglia_pantaloni": "M",
+      "gol_totali": 7,
+      "assist_totali": 4,
+      "presenze_totali": 15
+    },
+    {
+      "id": 4,
+      "nome": "Giuseppe",
+      "cognome": "Verdi",
+      "ruolo": "Trequartista",
+      "id_squadra": 2,
+      "foto_url": "",
+      "data_scadenza_certificato": "2027-09-20",
+      "stato": "disponibile",
+      "note_mediche": "",
+      "data_rientro_prevista": "",
+      "taglia_maglia": "XL",
+      "taglia_pantaloni": "XL",
+      "gol_totali": 10,
+      "assist_totali": 5,
+      "presenze_totali": 20
+    },
+    {
+      "id": 5,
+      "nome": "Antonio",
+      "cognome": "Marroni",
+      "ruolo": "Portiere",
+      "id_squadra": 2,
+      "foto_url": "",
+      "data_scadenza_certificato": "2026-01-20",
+      "stato": "recupero",
+      "note_mediche": "Stiramento muscolo retto femorale",
+      "data_rientro_prevista": "2026-03-01",
+      "taglia_maglia": "S",
+      "taglia_pantaloni": "S",
+      "gol_totali": 0,
+      "assist_totali": 2,
+      "presenze_totali": 5
+    },
+    {
+      "id": 6,
+      "nome": "Roberto",
+      "cognome": "Ferrari",
+      "ruolo": "Difensore",
+      "id_squadra": 2,
+      "foto_url": "",
+      "data_scadenza_certificato": "2027-11-30",
+      "stato": "disponibile",
+      "note_mediche": "",
+      "data_rientro_prevista": "",
+      "taglia_maglia": "L",
+      "taglia_pantaloni": "L",
+      "gol_totali": 1,
+      "assist_totali": 3,
+      "presenze_totali": 18
+    },
+    {
+      "id": 7,
+      "nome": "Gabriele",
+      "cognome": "Savino",
+      "ruolo": "Attaccante",
+      "id_squadra": 1,
+      "foto_url": "",
+      "data_scadenza_certificato": "2028-04-26",
+      "stato": "disponibile",
+      "note_mediche": "",
+      "data_rientro_prevista": "",
+      "taglia_maglia": "M",
+      "taglia_pantaloni": "M",
+      "gol_totali": 0,
+      "assist_totali": 0,
+      "presenze_totali": 0
+    }
+  ],
+  "partite": [
+    {
+      "id": 1,
+      "id_squadra": 1,
+      "avversario": "AC Giovani",
+      "data_ora": "2026-01-18T15:00:00Z",
+      "risultato": "3-1",
+      "marcatori": [
+        1,
+        1,
+        3
+      ],
+      "tipo": "casa"
+    },
+    {
+      "id": 2,
+      "id_squadra": 1,
+      "avversario": "FC Amici",
+      "data_ora": "2026-02-08T15:00:00Z",
+      "risultato": "2-2",
+      "marcatori": [
+        2,
+        3
+      ],
+      "tipo": "trasferta"
+    },
+    {
+      "id": 3,
+      "id_squadra": 1,
+      "avversario": "Virtus Calcio",
+      "data_ora": "2026-03-08T15:00:00Z",
+      "risultato": "3-2",
+      "marcatori": [],
+      "tipo": "casa"
+    },
+    {
+      "id": 4,
+      "id_squadra": 1,
+      "avversario": "Real Juniores",
+      "data_ora": "2026-04-19T14:30:00Z",
+      "risultato": null,
+      "marcatori": [],
+      "tipo": "trasferta"
+    },
+    {
+      "id": 5,
+      "id_squadra": 2,
+      "avversario": "Real Squadra",
+      "data_ora": "2026-01-11T20:00:00Z",
+      "risultato": "5-0",
+      "marcatori": [
+        4,
+        4,
+        4,
+        5,
+        6
+      ],
+      "tipo": "casa"
+    },
+    {
+      "id": 6,
+      "id_squadra": 2,
+      "avversario": "Sporting Club",
+      "data_ora": "2026-03-15T20:30:00Z",
+      "risultato": null,
+      "marcatori": [],
+      "tipo": "casa"
+    },
+    {
+      "id": 7,
+      "id_squadra": 2,
+      "avversario": "Atletico Nord",
+      "data_ora": "2026-05-03T17:00:00Z",
+      "risultato": null,
+      "marcatori": [],
+      "tipo": "trasferta"
+    }
+  ],
+  "allenamenti": [
+    {
+      "id": 1,
+      "data": "2026-02-10",
+      "id_squadra": 1,
+      "id_presenti": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "data": "2026-02-12",
+      "id_squadra": 1,
+      "id_presenti": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 3,
+      "data": "2026-02-10",
+      "id_squadra": 2,
+      "id_presenti": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": 4,
+      "data": "2026-02-12",
+      "id_squadra": 2,
+      "id_presenti": [
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "avvisi": [
+    {
+      "id": 1,
+      "titolo": "Allenamento anticipato",
+      "testo": "Martedi prossimo l allenamento inizia alle 17:30 invece delle 18:00. Portare le scarpette da indoor.",
+      "data_pubblicazione": "2026-02-20T10:00:00Z",
+      "id_squadra_target": 1
+    },
+    {
+      "id": 2,
+      "titolo": "Riunione pre-partita",
+      "testo": "Riunione obbligatoria venerdi alle 19:00 presso lo spogliatoio A. Sara presente anche il preparatore atletico.",
+      "data_pubblicazione": "2026-02-18T09:30:00Z",
+      "id_squadra_target": 2
+    },
+    {
+      "id": 3,
+      "titolo": "Attenzione: Scadenza certificati medici",
+      "testo": "Alcuni giocatori devono rinnovare il certificato medico entro fine mese. Chi non e in regola non potra essere convocato.",
+      "data_pubblicazione": "2026-02-15T08:00:00Z",
+      "id_squadra_target": null
+    },
+    {
+      "id": 4,
+      "titolo": "Nuovo orario palestra",
+      "testo": "Dal 1 marzo la palestra sara disponibile anche il lunedi mattina dalle 9 alle 11 per il lavoro di recupero infortuni.",
+      "data_pubblicazione": "2026-02-22T11:00:00Z",
+      "id_squadra_target": null
+    }
+  ]
+}
